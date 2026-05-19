@@ -1,0 +1,12 @@
+# Copy thành src/main/resources/application-local.properties (optional)
+# spring.config.import=optional:classpath:application-local.properties
+
+spring.datasource.url=jdbc:postgresql://localhost:5432/seveneleven
+spring.datasource.username=admin123
+spring.datasource.password=admin123
+
+server.port=8081
+app.seed.enabled=true
+
+jwt.secret=doi-chuoi-bi-mat-256-bit-khi-deploy-that
+jwt.expiration=86400000
