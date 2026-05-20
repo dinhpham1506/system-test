@@ -1,11 +1,11 @@
 package com.systemretail.user.service.impl;
 
-import com.systemretail.cart.entities.Cart;
+import com.systemretail.cart.entity.Cart;
 import com.systemretail.common.AppException;
 import com.systemretail.common.config.JwtUtil;
-import com.systemretail.user.dtos.AuthResponse;
-import com.systemretail.user.dtos.LoginRequest;
-import com.systemretail.user.dtos.RegisterRequest;
+import com.systemretail.user.dto.AuthResponse;
+import com.systemretail.user.dto.LoginRequest;
+import com.systemretail.user.dto.RegisterRequest;
 import com.systemretail.user.entity.User;
 import com.systemretail.user.enums.Role;
 import com.systemretail.user.enums.Status;

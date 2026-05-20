@@ -1,6 +1,6 @@
 package com.systemretail.order.dto;
 
-import com.systemretail.order.entities.Order;
+import com.systemretail.order.entity.Order;
 import lombok.Getter;
 import org.springframework.data.domain.Page;
 

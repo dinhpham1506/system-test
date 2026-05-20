@@ -50,11 +50,11 @@
 
       environment:
         SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/seveneleven
-        SPRING_DATASOURCE_USERNAME: postgres
-        SPRING_DATASOURCE_PASSWORD: postgres
+        SPRING_DATASOURCE_USERNAME: admin123
+        SPRING_DATASOURCE_PASSWORD: admin123
 
       ports:
-        - "8080:8080"
+        - "8081:8081"
 
       networks:
         - seven_network

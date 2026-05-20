@@ -1,8 +1,8 @@
 package com.systemretail.user.controller;
 
-import com.systemretail.user.dtos.AuthResponse;
-import com.systemretail.user.dtos.LoginRequest;
-import com.systemretail.user.dtos.RegisterRequest;
+import com.systemretail.user.dto.AuthResponse;
+import com.systemretail.user.dto.LoginRequest;
+import com.systemretail.user.dto.RegisterRequest;
 import com.systemretail.user.service.AuthService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;

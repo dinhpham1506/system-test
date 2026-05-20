@@ -1,6 +1,6 @@
 package com.systemretail.product.dto;
 
-import com.systemretail.product.entities.Product;
+import com.systemretail.product.entity.Product;
 import lombok.Getter;
 import org.springframework.data.domain.Page;
 

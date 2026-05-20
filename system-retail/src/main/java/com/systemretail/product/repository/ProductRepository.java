@@ -1,7 +1,7 @@
 package com.systemretail.product.repository;
 
 
-import com.systemretail.product.entities.Product;
+import com.systemretail.product.entity.Product;
 import com.systemretail.product.enums.ProductStatus;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;

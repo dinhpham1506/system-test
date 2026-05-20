@@ -1,6 +1,6 @@
 package com.systemretail.user.entity;
-import com.systemretail.cart.entities.Cart;
-import com.systemretail.order.entities.Order;
+import com.systemretail.cart.entity.Cart;
+import com.systemretail.order.entity.Order;
 import com.systemretail.user.enums.Status;
 import com.systemretail.common.entity.BaseEntity;
 import com.systemretail.user.enums.Role;

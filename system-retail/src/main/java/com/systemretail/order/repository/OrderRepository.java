@@ -1,7 +1,7 @@
 package com.systemretail.order.repository;
 
 
-import com.systemretail.order.entities.Order;
+import com.systemretail.order.entity.Order;
 import com.systemretail.order.enums.Status;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;

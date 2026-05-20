@@ -1,11 +1,11 @@
 package com.systemretail.common.config;
 
-import com.systemretail.cart.entities.Cart;
-import com.systemretail.order.entities.Order;
-import com.systemretail.order.entities.OrderItem;
+import com.systemretail.cart.entity.Cart;
+import com.systemretail.order.entity.Order;
+import com.systemretail.order.entity.OrderItem;
 import com.systemretail.order.enums.Status;
 import com.systemretail.order.repository.OrderRepository;
-import com.systemretail.product.entities.Product;
+import com.systemretail.product.entity.Product;
 import com.systemretail.product.enums.ProductStatus;
 import com.systemretail.product.repository.ProductRepository;
 import com.systemretail.user.entity.User;

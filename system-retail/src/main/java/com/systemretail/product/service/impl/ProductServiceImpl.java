@@ -4,7 +4,7 @@ import com.systemretail.common.AppException;
 import com.systemretail.product.dto.ProductPageResponse;
 import com.systemretail.product.dto.ProductRequest;
 import com.systemretail.product.dto.ProductResponse;
-import com.systemretail.product.entities.Product;
+import com.systemretail.product.entity.Product;
 import com.systemretail.product.enums.ProductStatus;
 import com.systemretail.product.repository.ProductRepository;
 import com.systemretail.product.service.ProductService;

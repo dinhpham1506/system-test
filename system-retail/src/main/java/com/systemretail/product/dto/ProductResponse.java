@@ -1,6 +1,6 @@
 package com.systemretail.product.dto;
 
-import com.systemretail.product.entities.Product;
+import com.systemretail.product.entity.Product;
 import com.systemretail.product.enums.ProductStatus;
 import lombok.Builder;
 import lombok.Getter;

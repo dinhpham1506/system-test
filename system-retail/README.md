@@ -1,26 +1,22 @@
 # Backend — System Retail
 
-API Spring Boot 4, PostgreSQL, JWT.
+REST API built with Spring Boot, PostgreSQL, JWT authentication.
 
-## Cần có
+## Prerequisites
 
 - Java 17+
 - Maven
 - PostgreSQL (database `seveneleven`)
 
-## Chạy local
+## Running locally
 
 **1. Database**
 
-Tạo DB `seveneleven`, user/pass khớp file config (mặc định `admin123` / `admin123`).
-
-Chỉ cần Postgres thì:
+Start PostgreSQL via Docker:
 
 ```bash
 docker compose up -d postgres
 ```
-
-(Service `app` trong compose đang lệch user/port với config local — nên chạy app bằng Maven/IDE cho đỡ phiền.)
 
 **2. Backend**
 
@@ -29,50 +25,41 @@ mvn spring-boot:run
 ```
 
 - Port: **8081**
-- Swagger: http://localhost:8081/swagger-ui/index.html
+- Swagger UI: http://localhost:8081/swagger-ui/index.html
 
-Lần đầu DB trống sẽ seed data (`app.seed.enabled=true`).
+On first run with an empty database, seed data will be inserted automatically (`app.seed.enabled=true`).
 
-## Account test
+## Test accounts
 
-| | Email | Pass |
-|---|--------|------|
-| Admin | admin@test.com | admin123 |
-| User | user@test.com | user123 |
+| Role  | Email           | Password |
+|-------|-----------------|----------|
+| Admin | admin@test.com  | admin123 |
+| User  | user@test.com   | user123  |
 
-Gọi API (trừ login/register) thêm header:
+All API calls (except login/register) require the header:
 
-`Authorization: Bearer <token>`
+```
+Authorization: Bearer <token>
+```
 
-## API đã có
+## API overview
 
 **Auth** (public)
 
 - `POST /api/auth/register`
 - `POST /api/auth/login`
 
-**User** (cần login)
+**User** (authenticated)
 
-- `GET /api/products` — sản phẩm AVAILABLE
-- `POST /api/orders` — tạo đơn, body `{ "items": [{ "productId": 1, "quantity": 2 }] }`
+- `GET /api/products` — list available products
+- `POST /api/orders` — create order, body: `{ "items": [{ "productId": 1, "quantity": 2 }] }`
 
 **Admin** (role ADMIN)
 
-- `GET/POST/PUT/DELETE /api/admin/products`
-- `GET /api/admin/orders`, `GET /api/admin/orders/{id}`
-
-Response đơn có `items` (tên SP, `unitPrice`, `subtotal`, `totalAmount`).
-
-## Chưa làm / biết trước
-
-- API giỏ hàng (entity có, chưa có controller)
-- App Flutter: folder `../mobile/`
-- Màn hình UI — test API qua Swagger hoặc mobile sau
-
-## Config
-
-Copy `application.properties.example` → `application-local.properties` nếu muốn đổi pass DB/JWT riêng (file local không commit).
-
-## Tech
-
-Spring Boot 4.0.6 · JPA · Security JWT · springdoc 3.0.3
+- `GET /api/admin/products` — list all products (supports `name`, `status` filter + pagination)
+- `GET /api/admin/products/{id}`
+- `POST /api/admin/products`
+- `PUT /api/admin/products/{id}`
+- `DELETE /api/admin/products/{id}`
+- `GET /api/admin/orders` — list all orders (supports `userId`, `status` filter + pagination)
+- `GET /api/admin/orders/{id}`

@@ -1,7 +1,7 @@
 package com.systemretail.cart.repository;
 
 
-import com.systemretail.cart.entities.Cart;
+import com.systemretail.cart.entity.Cart;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

@@ -1,6 +1,6 @@
 package com.systemretail.cart.dto;
 
-import com.systemretail.cart.entities.Cart;
+import com.systemretail.cart.entity.Cart;
 import lombok.Builder;
 import lombok.Getter;
 

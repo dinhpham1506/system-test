@@ -1,6 +1,6 @@
 package com.systemretail.order.dto;
 
-import com.systemretail.order.entities.OrderItem;
+import com.systemretail.order.entity.OrderItem;
 import lombok.Builder;
 import lombok.Getter;
 

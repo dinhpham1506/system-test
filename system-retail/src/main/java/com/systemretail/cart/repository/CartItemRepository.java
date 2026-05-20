@@ -1,6 +1,6 @@
 package com.systemretail.cart.repository;
 
-import com.systemretail.cart.entities.CartItem;
+import com.systemretail.cart.entity.CartItem;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface CartItemRepository extends JpaRepository<CartItem, Long> {

@@ -1,7 +1,7 @@
 package com.systemretail.order.repository;
 
 
-import com.systemretail.order.entities.OrderItem;
+import com.systemretail.order.entity.OrderItem;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;

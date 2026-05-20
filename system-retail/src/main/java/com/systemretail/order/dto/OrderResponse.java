@@ -1,7 +1,7 @@
 package com.systemretail.order.dto;
 
-import com.systemretail.order.entities.Order;
-import com.systemretail.order.entities.OrderItem;
+import com.systemretail.order.entity.Order;
+import com.systemretail.order.entity.OrderItem;
 import com.systemretail.order.enums.Status;
 import lombok.Builder;
 import lombok.Getter;
